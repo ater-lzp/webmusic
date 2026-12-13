@@ -1,0 +1,362 @@
+/* 背景颜色 */
+.primary {
+    background-color: #2196F3;
+}
+
+.accent {
+    background-color: #B71C1C;
+      
+}
+
+.secondary {
+    background-color: #CCCCCC;
+
+}
+
+.bg {
+    background-color: #F5F5F5;
+
+}
+
+.success {
+    background-color: #A5D6A7;
+
+}
+
+.warning {
+    background-color: #FF9800;
+
+}
+
+body {
+    font-family: 'Microsoft YaHei', SimSun, sans-serif;
+    line-height: 1.5;
+    color: black;
+}
+
+/* 文字颜色 */
+.gray_font {
+    color: gray;
+}
+.red_font{
+    color: #F44336;
+}
+.text_font {
+    /* color: #424242; */
+    color: black;
+}
+
+.text_font:hover {
+    color: #2196F3;
+}
+
+.blue_font {
+    color: #2196F3;
+}
+
+.active_color:hover {
+    color: #2196F3;
+}
+
+.hover-underline:hover {
+    text-decoration: underline;
+}
+
+/* 播放器伪类 */
+.aplayer-title:hover {
+    text-decoration: underline;
+}
+
+.margin-5 {
+    margin: 5px;
+}
+
+.margin-y-10 {
+    margin-bottom: 10px;
+}
+
+.margin-right-2 {
+    margin-right: 2px;
+}
+
+.margin-right-4 {
+    margin-right: 4px;
+}
+
+.margin-right-6 {
+    margin-right: 6px;
+}
+
+.margin-right-8 {
+    margin-right: 8px;
+}
+
+.margin-left-2 {
+    margin-left: 2px;
+}
+
+.margin-left-4 {
+    margin-left: 4px;
+}
+
+.margin-left-6 {
+    margin-left: 6px;
+}
+
+.margin-left-8 {
+    margin-left: 8px;
+}
+
+.margin-bottom-2 {
+    margin-bottom: 2px;
+}
+
+.margin-bottom-4 {
+    margin-bottom: 4px;
+}
+
+.margin-bottom-6 {
+    margin-bottom: 6px;
+}
+
+.margin-bottom-8 {
+    margin-bottom: 8px;
+}
+
+.margin-top-2 {
+    margin-top: 2px;
+}
+
+.margin-top-4 {
+    margin-top: 4px;
+}
+
+.margin-top-6 {
+    margin-top: 6px;
+}
+
+.margin-top-8 {
+    margin-top: 8px;
+}
+
+.flex-y-between {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.flex-x-center-y-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.flex-y-center {
+    display: flex;
+    align-items: center;
+}
+
+/* 媒体查询 */
+@media screen and (min-width:1200px) {
+    #all_list {
+        width: 66%;
+        font-size: 14px;
+    }
+
+    .el-carousel__item>.box {
+        width: 70%;
+        font-size: 14px;
+    }
+
+    /* 排行 */
+    #rank>.tabs {
+        width: 70%;
+    }
+
+    /* 歌单 */
+    #song_sheet>.tabs {
+        width: 70%;
+    }
+
+    /* 歌手 */
+    #Artist .tabs {
+        width: 70%;
+    }
+
+    /* MV */
+    #Mv .tabs {
+        width: 70%;
+    }
+
+    /* 搜索列表 */
+    #Search_content .tabs {
+        width: 70%;
+    }
+
+    /* 圆形图片 */
+    #Artist_list .el-avatar,
+    #User_list .el-avatar {
+        height: 200px;
+        width: 200px;
+    }
+
+}
+
+@media screen and (min-width:992px) and (max-width:1200px) {
+    #all_list {
+        width: 66%;
+        font-size: 13px;
+    }
+
+    .el-carousel__item>.box {
+        width: 70%;
+        font-size: 13px;
+    }
+
+    /* 排行 */
+    #rank>.tabs {
+        width: 80%;
+    }
+
+    /* 歌单 */
+    #song_sheet>.tabs {
+        width: 80%;
+    }
+
+    /* 歌手 */
+    #Artist .tabs {
+        width: 80%;
+    }
+
+    /* MV */
+    #Mv .tabs {
+        width: 80%;
+    }
+
+    /* 搜索列表 */
+    #Search_content .tabs {
+        width: 80%;
+    }
+
+    /* 圆形图片 */
+    #Artist_list .el-avatar,
+    #User_list .el-avatar {
+        height: 150px;
+        width: 150px;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    #all_list {
+        font-size: 12px;
+        width: 66%;
+    }
+
+    .el-carousel__item>.box {
+        width: 70%;
+        font-size: 12px;
+    }
+
+    /* 排行 */
+    #rank>.tabs {
+        width: 90%;
+    }
+
+    /* 歌单 */
+    #song_sheet>.tabs {
+        width: 90%;
+    }
+
+    /* 歌手 */
+    #Artist .tabs {
+        width: 90%;
+    }
+
+    /* MV */
+    #Mv .tabs {
+        width: 90%;
+    }
+
+    /* 搜索列表 */
+    #Search_content .tabs {
+        width: 90%;
+    }
+
+    /* 圆形图片 */
+    #Artist_list .el-avatar,
+    #User_list .el-avatar {
+        height: 110px;
+        width: 110px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    #all_list {
+        font-size: 11px;
+        width: 94%;
+    }
+
+    .el-carousel__item>.box {
+        width: 70%;
+        font-size: 11px;
+    }
+
+    /* 排行 */
+    #rank>.tabs {
+        width: 100%;
+    }
+
+    /* 歌单 */
+    #song_sheet>.tabs {
+        width: 100%;
+    }
+
+    /* 歌手 */
+    #Artist .tabs {
+        width: 100%;
+    }
+
+    /* MV */
+    #Mv .tabs {
+        width: 100%;
+    }
+
+    /* 搜索列表 */
+    #Search_content .tabs {
+        width: 100%;
+    }
+
+    /* 圆形图片 */
+    #Artist_list .el-avatar,
+    #User_list .el-avatar {
+        height: 80px;
+        width: 80px;
+    }
+}
+
+
+/* 阿里图标库 */
+
+@font-face {
+    font-family: "iconfont";
+    /* Project id 4467624 */
+    src: url('//at.alicdn.com/t/c/font_4467624_vlgi24amxj.woff2?t=1718904675275') format('woff2'),
+        url('//at.alicdn.com/t/c/font_4467624_vlgi24amxj.woff?t=1718904675275') format('woff'),
+        url('//at.alicdn.com/t/c/font_4467624_vlgi24amxj.ttf?t=1718904675275') format('truetype');
+}
+
+.iconfont {
+    font-family: "iconfont" !important;
+    font-size: 16px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-fanhui:before {
+    content: "\e60f";
+}
